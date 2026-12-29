@@ -1,0 +1,8 @@
+@font-face{font-family:Baloo;src:url(baloo-2-latin-800-normal.woff2);font-display:swap}
+body{margin:0;background:#fdf3e0;color:#43290f;font:18px/1.6 system-ui,sans-serif}
+header img{width:100%;max-height:420px;object-fit:cover;display:block}
+main{max-width:680px;margin:auto;padding:24px 20px 48px}
+h1,h2{font-family:Baloo,sans-serif;line-height:1.2;color:#7a3e12}
+a{color:#1f6672}
+.tugma{display:inline-block;background:#2f7d8c;color:#fff;padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:700}
+footer{margin-top:40px;border-top:1px solid #e2c79a;padding-top:16px}
